@@ -1,0 +1,10 @@
+venv/
+.venv/
+data/
+*.npy
+*.pth
+*.pt
+notebooks/
+*.json
+*.csv
+csv/
