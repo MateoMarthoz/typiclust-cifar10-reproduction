@@ -1,5 +1,7 @@
 # TypiClust (TPCRP) — Reproduction and Evaluation on CIFAR-10
 
+*March 2025*
+
 Reproduction and evaluation of **TypiClust** for low-budget active learning on CIFAR-10, following Van Engelen & Hoos (2022). This repository implements **TPCRP** (TypiClust with a SimCLR-pretrained ResNet-18 backbone and K-means clustering), compares it against random labelling across several learning frameworks, and includes an experimental **uncertainty-aware modification** to the selection strategy.
 
 The work is motivated by the paper’s central claim that optimal active learning (AL) strategies depend on annotation budget: under tight budgets, diverse and *typical* examples outperform uncertainty-based sampling, whereas high-budget regimes favour less representative, more uncertain points—a “phase transition” in how labels should be chosen.
